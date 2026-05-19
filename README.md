@@ -11,6 +11,14 @@ Everything stays on your machine:
 - no database
 - no authentication
 
+## Demo Screenshots
+
+Reference target set and matching UI:
+
+![WhatsApp Person Finder demo screenshot 1](./1.png)
+
+![WhatsApp Person Finder demo screenshot 2](./2.png)
+
 ## What It Does
 
 - scans only visible, already-loaded `<img>` elements in WhatsApp Web
@@ -172,4 +180,3 @@ The extension logs the scan in a readable format, for example:
 
 If you change the extension, reload it in `chrome://extensions`.
 If you change the backend, restart `uvicorn`.
-
