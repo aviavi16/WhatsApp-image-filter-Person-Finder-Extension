@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pillow
+python-multipart
+numpy
+insightface
+onnxruntime
+opencv-python-headless

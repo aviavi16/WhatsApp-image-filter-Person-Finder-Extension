@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WhatsApp Person Finder</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="popup-body">
+    <main class="popup-card">
+      <header class="popup-header">
+        <div>
+          <p class="eyebrow">Local POC</p>
+          <h1>WhatsApp Person Finder</h1>
+        </div>
+        <p class="subtitle">Find this person in visible photos. Everything stays on your machine.</p>
+      </header>
+
+      <section class="panel">
+        <label class="field">
+          <span>Target face photos</span>
+          <input id="targetImageInput" type="file" accept="image/*" multiple />
+          <div id="targetSummary" class="field-meta field-summary">Upload 3-5 clear photos of the same person for best results.</div>
+        </label>
+
+        <label class="field">
+          <span>Mode</span>
+          <select id="modeSelect">
+            <option value="person" selected>Same person (face recognition)</option>
+            <option value="image">Whole image similarity (legacy/debug)</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Match threshold</span>
+          <input id="thresholdInput" type="range" min="0" max="1" step="0.01" value="0.45" />
+          <div class="field-meta">
+            <span>0.00</span>
+            <span id="thresholdValue">0.45</span>
+            <span>1.00</span>
+          </div>
+        </label>
+      </section>
+
+      <section class="actions actions-primary">
+        <button id="findButton" class="primary">Find this person in visible photos</button>
+      </section>
+
+      <section class="actions actions-secondary">
+        <button id="resetButton" class="secondary">Reset highlights</button>
+        <button id="showOnlyButton" class="secondary">Show only matches</button>
+        <button id="restoreButton" class="secondary">Restore all images</button>
+      </section>
+
+      <section class="status">
+        <div class="status-label">Status</div>
+        <div id="statusText" class="status-text">Upload a target face photo to begin.</div>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

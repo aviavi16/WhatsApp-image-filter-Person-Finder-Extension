@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "WhatsApp Web Image Filter POC",
+  "version": "0.4.0",
+  "description": "Local proof-of-concept for finding the same person in visible WhatsApp Web photos.",
+  "permissions": ["storage", "tabs", "scripting"],
+  "host_permissions": ["https://web.whatsapp.com/*", "http://localhost:8000/*"],
+  "action": {
+    "default_title": "WhatsApp Image Filter",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
